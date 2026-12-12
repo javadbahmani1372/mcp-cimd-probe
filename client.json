@@ -1,0 +1,1 @@
+{"client_id":"https://raw.githubusercontent.com/javadbahmani1372/mcp-cimd-probe/main/client.json","client_name":"ChatGPT protocol probe","redirect_uris":["https://recordboutique.ir/mcp-oauth-callback"],"token_endpoint_auth_method":"none","grant_types":["authorization_code","refresh_token"],"response_types":["code"]}
